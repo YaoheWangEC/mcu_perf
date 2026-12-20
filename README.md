@@ -33,3 +33,8 @@
   编译选项和移植细节见 `project/WCH/coremark_ch32v203g6u6/README.md`。
 - `-O3` 和 `-Os` 的官方 2K validation run（seeds `0x3415,0x3415,0x66`，
   `seedcrc=0x18f2`）均已通过；详细结果见工程 README。
+
+## 许可证
+
+除第三方代码外，本仓库原创的代码和文档采用根目录 [LICENSE](LICENSE) 的 MIT 许可；
+厂商固件库、启动文件以及 CoreMark、Dhrystone 等第三方代码保留其原有版权和许可证。
