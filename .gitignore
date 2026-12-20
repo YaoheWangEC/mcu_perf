@@ -50,3 +50,7 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# MounRiver Studio build output and local workspace metadata
+obj/
+.mrs/
