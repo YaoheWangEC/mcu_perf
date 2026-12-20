@@ -6,6 +6,7 @@
 |---|---|---|---:|---:|---:|---:|---|
 | CH32V203G6U6 | O3 | RISC-V | 144 | 2.437 | 233.466 | 1.621 | `Arr_2_Glob[29][50]` SRAM adaptation |
 | CH32V203G6U6 | Os | RISC-V | 144 | 4.763 | 119.470 | 0.829 | `Arr_2_Glob[29][50]` SRAM adaptation |
+| CH32V203G6U6 | O0 | RISC-V | 144 | 6.729 | 84.578 | 0.587 | `Arr_2_Glob[29][50]` SRAM adaptation |
 
 说明：
 
@@ -17,13 +18,11 @@
 |---|---|---|---|---:|---:|---:|---|
 | CH32V203G6U6 | 1.02 | O3 | RISC-V | 144 | 370.825 | 2.575 | MEM_STATIC; validation run PASS |
 | CH32V203G6U6 | 1.02 | Os | RISC-V | 144 | 239.594 | 1.664 | MEM_STATIC; validation run PASS |
+| CH32V203G6U6 | 1.02 | O0 | RISC-V | 144 | 85.252 | 0.592 | MEM_STATIC; validation run PASS |
 
 说明：
 
-- CoreMark 分数取官方 `CoreMark 1.0 : ...` 行的值；
-  均为 2K performance run，seeds `0,0,0x66`：
-  `-O3` 自动迭代 6000 次，耗时 16.180138 s；
-  `-Os` 自动迭代 3000 次，耗时 12.521176 s。
+- CoreMark 分数取官方 `CoreMark 1.0 : ...` 行的值。
 
 ## 许可证
 
