@@ -54,3 +54,22 @@ dkms.conf
 # MounRiver Studio build output and local workspace metadata
 obj/
 .mrs/
+
+# Keil MDK build output and local user workspace metadata
+objects/
+listings/
+*.axf
+*.crf
+*.lnp
+*.sct
+*.dep
+*.htm
+*.uvguix.*
+*.uvoptx.bak
+
+# AT32 Work Bench backup files
+backup/
+*.bak
+
+# Editor / IDE local state
+.vscode/
