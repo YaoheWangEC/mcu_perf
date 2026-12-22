@@ -2,14 +2,14 @@
 
 ## Dhrystone scores of some MCUs
 
-| MCU | Opt | Arch | Freq/MHz | Time/ms | DMIPS | DMIPS/MHz | Notes |
-|---|---|---|---:|---:|---:|---:|---|
-| CH32V203G6U6 | O3 | RISC-V | 144 | 2.437 | 233.466 | 1.621 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
-| CH32V203G6U6 | Os | RISC-V | 144 | 4.763 | 119.470 | 0.829 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
-| CH32V203G6U6 | O0 | RISC-V | 144 | 6.729 | 84.578 | 0.587 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
-| AT32F435VGT7 | O3 (-Otime) | ARM Cortex-M4F | 288 | 12.986 | 438.275 | 1.521 | 10000 runs; standard `[50][50]` |
-| AT32F435VGT7 | O3 (-Ospace) | ARM Cortex-M4F | 288 | 22.430 | 253.739 | 0.881 | 10000 runs; standard `[50][50]` |
-| AT32F435VGT7 | O0 (-Ospace) | ARM Cortex-M4F | 288 | 29.375 | 193.753 | 0.672 | 10000 runs; standard `[50][50]` |
+| MCU | Opt | Arch | Freq/MHz | DMIPS | DMIPS/MHz | Notes |
+|---|---|---|---:|---:|---:|---|
+| CH32V203G6U6 | O3 | RISC-V | 144 | 233.466 | 1.621 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
+| CH32V203G6U6 | Os | RISC-V | 144 | 119.470 | 0.829 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
+| CH32V203G6U6 | O0 | RISC-V | 144 | 84.578 | 0.587 | 1000 runs; `Arr_2_Glob[29][50]` SRAM adaptation |
+| AT32F435VGT7 | O3 (-Otime) | ARM Cortex-M4F | 288 | 438.275 | 1.521 | 10000 runs; standard `[50][50]` |
+| AT32F435VGT7 | O3 (-Ospace) | ARM Cortex-M4F | 288 | 253.739 | 0.881 | 10000 runs; standard `[50][50]` |
+| AT32F435VGT7 | O0 (-Ospace) | ARM Cortex-M4F | 288 | 193.753 | 0.672 | 10000 runs; standard `[50][50]` |
 
 ## CoreMark scores of some MCUs
 
