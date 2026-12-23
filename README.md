@@ -13,6 +13,9 @@
 | AT32F405RCT7-7 | O3 (-Otime) | ARM Cortex-M4F | 216 | 331.311 | 1.533 | 10000 runs; standard `[50][50]` |
 | AT32F405RCT7-7 | O3 (-Ospace) | ARM Cortex-M4F | 216 | 194.495 | 0.900 | 10000 runs; standard `[50][50]` |
 | AT32F405RCT7-7 | O0 (-Ospace) | ARM Cortex-M4F | 216 | 147.566 | 0.683 | 10000 runs; standard `[50][50]` |
+| AT32F415CBT7 | O3 (-Otime) | ARM Cortex-M4 | 150 | 179.717 | 1.198 | 10000 runs; standard `[50][50]` |
+| AT32F415CBT7 | O3 (-Ospace) | ARM Cortex-M4 | 150 | 106.977 | 0.713 | 10000 runs; standard `[50][50]` |
+| AT32F415CBT7 | O0 (-Ospace) | ARM Cortex-M4 | 150 | 81.770 | 0.545 | 10000 runs; standard `[50][50]` |
 
 ## CoreMark scores of some MCUs
 
@@ -27,6 +30,9 @@
 | AT32F405RCT7-7 | 1.02 | O3 (-Otime) | ARM Cortex-M4F | 216 | 569.807 | 2.638 | MEM_STATIC; validation run PASS |
 | AT32F405RCT7-7 | 1.02 | O3 (-Ospace) | ARM Cortex-M4F | 216 | 365.155 | 1.691 | MEM_STATIC; validation run PASS |
 | AT32F405RCT7-7 | 1.02 | O0 (-Ospace) | ARM Cortex-M4F | 216 | 283.034 | 1.310 | MEM_STATIC; validation run PASS |
+| AT32F415CBT7 | 1.02 | O3 (-Otime) | ARM Cortex-M4 | 150 | 305.929 | 2.040 | MEM_STATIC; validation run PASS |
+| AT32F415CBT7 | 1.02 | O3 (-Ospace) | ARM Cortex-M4 | 150 | 193.243 | 1.288 | MEM_STATIC; validation run PASS |
+| AT32F415CBT7 | 1.02 | O0 (-Ospace) | ARM Cortex-M4 | 150 | 159.081 | 1.061 | MEM_STATIC; validation run PASS |
 
 ## 许可证
 
