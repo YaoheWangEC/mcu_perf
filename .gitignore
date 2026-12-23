@@ -73,3 +73,7 @@ backup/
 
 # Editor / IDE local state
 .vscode/
+
+# Benchmark automation temporary workspace and Python bytecode
+tools/bench_auto/work/
+__pycache__/
