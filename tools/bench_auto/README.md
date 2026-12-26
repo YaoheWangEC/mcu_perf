@@ -15,6 +15,7 @@ AT32 与 WCH CH32V 系列 MCU 的自动化编译、烧录与串口跑分采集�
 | `ch32v307vct6/` | `project/WCH/dhrystone_coremark_ch32v307vct6` | 48 / 72 / 96 / 120 / 144 (MRS2 + GCC 8.2.0, FPU off/on) |
 | `ch32v303rct6/` | `project/WCH/dhrystone_coremark_ch32v303rct6` | 120 / 144 (MRS2 + GCC 8.2.0, FPU off/on) |
 | `ch32v006f8u6/` | `project/WCH/dhrystone_ch32v006f8u6`, `project/WCH/coremark_ch32v006f8u6` | 8 / 24 / 48 (MRS2 + GCC 12.2.0, 含 `run_ws_probe.py`) |
+| `ch32x035f8u6/` | `project/WCH/dhrystone_coremark_ch32x035f8u6` | 8 / 12 / 16 / 24 / 48 (MRS2 + GCC 8.2.0, HSI) |
 
 ## 环境依赖
 
