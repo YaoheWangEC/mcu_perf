@@ -22,6 +22,9 @@
 | CH32V006F8U6 | O3 | RISC-V | 48 | 25.436 | 0.529 | 10000 runs; `Arr_2_Glob[29][50]` SRAM adaptation; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
 | CH32V006F8U6 | Os | RISC-V | 48 | 10.713 | 0.223 | 10000 runs; `Arr_2_Glob[29][50]` SRAM adaptation; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
 | CH32V006F8U6 | O0 | RISC-V | 48 | 13.009 | 0.271 | 10000 runs; `Arr_2_Glob[29][50]` SRAM adaptation; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
+| CH32X035F8U6 | O3 | RISC-V | 48 | 27.875 | 0.580 | 10000 runs; standard `[50][50]`; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
+| CH32X035F8U6 | Os | RISC-V | 48 | 13.184 | 0.274 | 10000 runs; standard `[50][50]`; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
+| CH32X035F8U6 | O0 | RISC-V | 48 | 10.998 | 0.229 | 10000 runs; standard `[50][50]`; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
 | AT32F435VGT7 | O3 (-Otime) | ARM Cortex-M4F | 288 | 438.275 | 1.521 | 10000 runs; standard `[50][50]` |
 | AT32F435VGT7 | O3 (-Ospace) | ARM Cortex-M4F | 288 | 253.739 | 0.881 | 10000 runs; standard `[50][50]` |
 | AT32F435VGT7 | O0 (-Ospace) | ARM Cortex-M4F | 288 | 193.753 | 0.672 | 10000 runs; standard `[50][50]` |
@@ -57,6 +60,9 @@
 | CH32V006F8U6 | 1.02 | O3 | RISC-V | 48 | 60.371 | 1.258 | MEM_STATIC; validation PASS; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
 | CH32V006F8U6 | 1.02 | Os | RISC-V | 48 | 46.492 | 0.969 | MEM_STATIC; validation PASS; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
 | CH32V006F8U6 | 1.02 | O0 | RISC-V | 48 | 15.472 | 0.322 | MEM_STATIC; validation PASS; 2 WS; `rv32ec_zmmul_xw/ilp32e` |
+| CH32X035F8U6 | 1.02 | O3 | RISC-V | 48 | 44.567 | 0.928 | MEM_STATIC; validation PASS; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
+| CH32X035F8U6 | 1.02 | Os | RISC-V | 48 | 31.690 | 0.660 | MEM_STATIC; validation PASS; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
+| CH32X035F8U6 | 1.02 | O0 | RISC-V | 48 | 11.652 | 0.243 | MEM_STATIC; validation PASS; HSI 48 MHz, 2 WS; `rv32imacxw/ilp32` |
 | AT32F435VGT7 | 1.02 | O3 (-Otime) | ARM Cortex-M4F | 288 | 760.833 | 2.642 | MEM_STATIC; validation run PASS |
 | AT32F435VGT7 | 1.02 | O3 (-Ospace) | ARM Cortex-M4F | 288 | 483.291 | 1.678 | MEM_STATIC; validation run PASS |
 | AT32F435VGT7 | 1.02 | O0 (-Ospace) | ARM Cortex-M4F | 288 | 375.249 | 1.303 | MEM_STATIC; validation run PASS |
